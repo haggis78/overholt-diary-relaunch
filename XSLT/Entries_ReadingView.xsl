@@ -144,7 +144,7 @@
     <xsl:template match="cell">
         <xsl:choose>
             <xsl:when test="@rend='right'">
-                <td text-align="right"><xsl:apply-templates/></td>
+                <td align="right"><xsl:apply-templates/></td>
             </xsl:when>
             <xsl:otherwise>
                 <td><xsl:apply-templates/></td>
